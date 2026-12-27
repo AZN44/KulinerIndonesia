@@ -1718,7 +1718,7 @@ button {
     }
 
 .mknfav {
-    display: flex;
+    display: flex !important;
     text-align: center;
     width: max-content;
     color: var(--color-cornflower-blue);
