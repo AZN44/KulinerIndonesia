@@ -370,13 +370,14 @@ button {
 
     .cnt-text img {
         width: 40%;
-        height: 40%;
+        height: 220px;
+        min-width: 40%;
+        flex-shrink: 0;
         border-radius: 50px 5px 50px 5px;
         object-fit: cover;
-        background-clip: content-box;
-        background-position: center;
-        background-size: cover;
+        object-position: center;
         margin-right: 10px;
+        box-sizing: border-box;
     }
 
 .text-beranda {
