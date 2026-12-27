@@ -107,8 +107,8 @@ app.get("/api/kuliner/:id", async (req, res) => {
 module.exports = app;
 
 if (require.main === module) {
-    app.listen(process.env.PORT || 3000, "0.0.0.0", () => {
-        console.log("Server berjalan!");
+    app.listen(PORT, () => {
+        console.log(`Server running`);
     });
 }
 
