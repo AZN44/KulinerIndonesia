@@ -13,6 +13,9 @@ const supabase = createClient(
     process.env.SUPABASE_API_KEY
 );
 
+const PORT = process.env.PORT || 3000;
+
+
 app.get("/api/kuliner", async (req, res) => {
     try {
         const nama = req.query.nama || "";
@@ -106,9 +109,10 @@ app.get("/api/kuliner/:id", async (req, res) => {
 
 module.exports = app;
 
+
 if (require.main === module) {
     app.listen(PORT, () => {
-        console.log(`Server running`);
+        console.log(`Server running on port ${PORT}`);
     });
 }
 
