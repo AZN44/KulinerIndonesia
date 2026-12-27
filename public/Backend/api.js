@@ -26,8 +26,12 @@ export async function ambilKuliner(
 }
 
 export async function ambilkulinerid(id) {
+    const params = new URLSearchParams({
+        id: String(id)
+    });
+
     const response = await fetch(
-        `${API_URL}/kuliner/${encodeURIComponent(id)}`
+        `${API_URL}/kuliner?${params.toString()}`
     );
 
     if (!response.ok) {
@@ -38,12 +42,16 @@ export async function ambilkulinerid(id) {
 }
 
 export async function favorits(ids) {
+    if (!ids || ids.length === 0) {
+        return [];
+    }
+
     const params = new URLSearchParams({
         ids: ids.join(",")
     });
 
     const response = await fetch(
-        `${API_URL}/kuliner/favorit?${params}`
+        `${API_URL}/kuliner?${params.toString()}`
     );
 
     if (!response.ok) {
