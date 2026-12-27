@@ -1,3 +1,4 @@
+
 require("dotenv").config();
 
 const cors = require("cors");
@@ -5,8 +6,7 @@ const { createClient } = require("@supabase/supabase-js");
 const express = require("express");
 const app = express();
 
-app.use(cors())
-
+app.use(cors());
 
 const supabase = createClient(
     process.env.SUPABASE_URL,
@@ -15,9 +15,47 @@ const supabase = createClient(
 
 const PORT = process.env.PORT || 3000;
 
-
 app.get("/api/kuliner", async (req, res) => {
     try {
+        const { id, ids } = req.query;
+
+        if (id !== undefined) {
+            const { data, error } = await supabase
+                .from("kuliner")
+                .select("*")
+                .eq("id", id)
+                .maybeSingle();
+
+            if (error) throw error;
+
+            if (!data) {
+                return res.status(404).json({
+                    error: "Kuliner tidak ditemukan"
+                });
+            }
+
+            return res.json(data);
+        }
+
+        if (ids !== undefined) {
+            const idlist = ids.split(",").map(Number);
+
+            if (idlist.some(n => !Number.isInteger(n) || n <= 0)) {
+                return res.status(400).json({
+                    error: "ID favorit tidak valid"
+                });
+            }
+
+            const { data, error } = await supabase
+                .from("kuliner")
+                .select("*")
+                .in("id", idlist);
+
+            if (error) throw error;
+
+            return res.json(data);
+        }
+
         const nama = req.query.nama || "";
         const provinsi = req.query.provinsi || "";
 
@@ -49,70 +87,84 @@ app.get("/api/kuliner", async (req, res) => {
 
         if (error) throw error;
 
-        res.json(data);
+        return res.json(data);
 
     } catch (error) {
         console.error("Error mengambil kuliner:", error);
 
-        res.status(500).json({
+        return res.status(500).json({
             message: "Gagal mengambil data kuliner"
         });
     }
 });
 
 app.get("/api/kuliner/favorit", async (req, res) => {
-    const { ids } = req.query;
+    try {
+        const { ids } = req.query;
 
-    if (!ids) {
-        return res.json([]);
-    }
+        if (!ids) {
+            return res.json([]);
+        }
 
-    const idlist = ids.split(",").map(Number);
+        const idlist = ids.split(",").map(Number);
 
-    const { data, error } = await supabase.from("kuliner").select("*").in("id", idlist);
+        if (idlist.some(n => !Number.isInteger(n) || n <= 0)) {
+            return res.status(400).json({
+                error: "ID favorit tidak valid"
+            });
+        }
 
+        const { data, error } = await supabase
+            .from("kuliner")
+            .select("*")
+            .in("id", idlist);
 
-    if (error) {
+        if (error) throw error;
+
+        return res.json(data);
+
+    } catch (error) {
+        console.error("Error mengambil favorit:", error);
+
         return res.status(500).json({
-            error: error.message
+            message: "Gagal mengambil data favorit"
         });
     }
-
-
-    res.json(data);
 });
-
 
 app.get("/api/kuliner/:id", async (req, res) => {
-    const { id } = req.params;
+    try {
+        const { id } = req.params;
 
-    const { nama, provinsi } = req.query;
+        const { data, error } = await supabase
+            .from("kuliner")
+            .select("*")
+            .eq("id", id)
+            .maybeSingle();
 
-    const { data, error } = await supabase.from("kuliner").select("*").eq("id", id).maybeSingle();
+        if (error) throw error;
 
+        if (!data) {
+            return res.status(404).json({
+                error: "Kuliner tidak ditemukan"
+            });
+        }
 
-    if (error) {
+        return res.json(data);
+
+    } catch (error) {
+        console.error("Error mengambil detail kuliner:", error);
+
         return res.status(500).json({
-            error: error.message
+            message: "Gagal mengambil data kuliner"
         });
     }
-
-    if (!data) {
-        return res.status(404).json({
-            error: "Kuliner tidak ditemukan"
-        });
-    }
-
-    res.json(data);
 });
 
-
 module.exports = app;
-
 
 if (require.main === module) {
     app.listen(PORT, () => {
         console.log(`Server running on port ${PORT}`);
     });
 }
-
