@@ -3,7 +3,7 @@ const API_URL = "/api";
 export async function ambilKuliner(
     nama = "",
     provinsi = "",
-    limit = 30,
+    limit = 999,
     offset = 0
 ) {
     const params = new URLSearchParams();
