@@ -1,3 +1,0 @@
-export const api_key = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBucGxpYnJjcnhncGd1eHB1Zm16Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODczNTc2OTUsImV4cCI6MjEwMjkzMzY5NX0.uMswo0T5YFh0Oc4An5VLNW5hu0lOra8wNZD3ZCKFP58";
-export const SupabaseUrl = "https://pnplibrcrxgpguxpufmz.supabase.co/rest/v1/kuliner"
-
