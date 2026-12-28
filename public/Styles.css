@@ -2130,6 +2130,14 @@ button {
         grid-template-columns: 1fr;
     }
 
+    .pj-bottom-left {
+        order: 2;
+    }
+
+    .pj-bottom-right {
+        order: 1;
+    }
+
     .list_bahan,
     .resep,
     .bahan {
