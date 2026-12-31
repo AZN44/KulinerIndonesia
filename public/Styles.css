@@ -207,7 +207,7 @@ button {
     list-style-type: none;
     padding: 10px;
     margin: 4px;
-    gap:0px;
+    gap: 0px;
     justify-content: center;
 }
 
@@ -251,7 +251,7 @@ button {
     gap: 2px;
     text-decoration: none;
     color: #245BDB;
-    ffont-family: 'Nunito', sans-serif;
+    font-family: 'Nunito', sans-serif;
     font-weight: 700;
 }
 
@@ -533,13 +533,13 @@ button {
     margin-top: auto;
 }
 
-        .footer-main {
-            width: 100%;
-            box-sizing: border-box;
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
+.footer-main {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
 
 .footer-link {
     box-sizing: border-box;
@@ -553,18 +553,18 @@ button {
     background-color: #294B72;
 }
 
-.footer-link h3 {
-    color: var(--color-white);
-}
+    .footer-link h3 {
+        color: var(--color-white);
+    }
 
     .footer-link a {
         color: #DCE8F5;
         text-decoration: none;
     }
 
-    .footer-link a:hover {
-        text-decoration: underline;
-    }
+        .footer-link a:hover {
+            text-decoration: underline;
+        }
 
     .footer-link div {
         display: flex;
@@ -582,13 +582,13 @@ button {
     box-sizing: border-box;
 }
 
-.footer-top h2 {
-    color: var(--color-white);
-}
+    .footer-top h2 {
+        color: var(--color-white);
+    }
 
-.footer-top p {
-    color: #DCE8F5;
-}
+    .footer-top p {
+        color: #DCE8F5;
+    }
 
 @keyframes rotate {
     0% {
@@ -624,7 +624,7 @@ button {
 }
 
 .search_nav {
-    display: flex;
+    display: none;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -883,7 +883,8 @@ button {
             background-color: var(--color-hover-bg);
         }
 
-#search {
+#search,
+#search-nav {
     flex: 1;
     background-color: var(--color-bg-gradient-start);
     min-width: 0;
@@ -895,12 +896,14 @@ button {
     z-index: 301;
 }
 
-    #search:hover {
+    #search:hover,
+    #search-nav:hover {
         border: 2px solid var(--color-dark-blue);
         box-shadow: 0 0 10px var(--color-dark-blue) inset;
     }
 
-    #search:active {
+    #search:active,
+    #search-nav:active {
         border: 2px solid var(--color-navy);
         box-shadow: 0 0 10px var(--color-blue) inset;
     }
@@ -926,7 +929,7 @@ button {
 .search_button {
     flex-shrink: 1;
     min-width: 0;
-    var(--color-white)-space: nowrap;
+    white-space: nowrap;
     background: linear-gradient(to right, var(--color-blue-primary), var(--color-orange-accent));
     color: var(--color-white);
     padding: 15px 40px;
@@ -1364,7 +1367,7 @@ button {
 
 .p_penjelasan {
     grid-area: penjelasan;
-    margin: 0; 
+    margin: 0;
 }
 
 .pj-bottom-left {
@@ -1614,7 +1617,6 @@ button {
     flex-direction: row;
     gap: 20px;
     align-items: center;
-    
 }
 
 
@@ -1751,7 +1753,7 @@ button {
 }
 
 .aboutme {
-    display: flex;
+    display: none;
     flex-direction: column;
     padding: 20px;
     gap: 20px;
@@ -2064,7 +2066,7 @@ button {
         }
 
     .nav_h1 {
-        var(--color-white)-space: nowrap;
+        white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
         min-width: 0;
@@ -2072,7 +2074,8 @@ button {
     }
 
     .searchforNav,
-    #search {
+    #search,
+    #search-nav {
         max-width: 100%;
     }
 
@@ -2156,33 +2159,33 @@ button {
             "kiri";
     }
 
-        .pj-bottom-left {
-            order: 2;
-        }
-
-        .pj-bottom-right {
-            order: 1;
-        }
-
-        .list_bahan,
-        .resep,
-        .bahan {
-            width: 100%;
-        }
-
-        .pj-top-right {
-            align-items: center;
-            text-align: center;
-        }
-
-            .pj-top-right .btnfav {
-                align-self: center;
-            }
-
-        .img_pj {
-            border-radius: 10px;
-        }
+    .pj-bottom-left {
+        order: 2;
     }
+
+    .pj-bottom-right {
+        order: 1;
+    }
+
+    .list_bahan,
+    .resep,
+    .bahan {
+        width: 100%;
+    }
+
+    .pj-top-right {
+        align-items: center;
+        text-align: center;
+    }
+
+        .pj-top-right .btnfav {
+            align-self: center;
+        }
+
+    .img_pj {
+        border-radius: 10px;
+    }
+}
 
 @media screen and (max-width: 600px) {
     .nav-text {
@@ -2209,7 +2212,7 @@ button {
 
     .nav_h1 {
         font-size: 16px;
-        var(--color-white)-space: nowrap;
+        white-space: nowrap;
         overflow: visible;
         text-overflow: ellipsis;
         max-width: 140px;
@@ -2310,88 +2313,85 @@ button {
             "kiri";
     }
 
-        .h2_search {
-            font-size: 32px;
-        }
-
-        .p_search,
-        .p_dsk {
-            font-size: 15px;
-        }
-
-        .img_pj {
-            width: 100%;
-            height: 32vh;
-            border-radius: 10px;
-        }
-
-        .btnfav,
-        .btnfavb {
-            padding: 12px 16px;
-            font-size: 15px;
-            margin-right: 10px;
-        }
-
-        .div_bahan span {
-            font-size: 36px;
-        }
-
-        .cnt-search {
-            margin: 20px 10px;
-            padding: 10px;
-        }
-
-        .nav form.active {
-            display: none !important;
-        }
-
-        #list_makanan {
-            grid-template-columns: 1fr;
-            gap: 16px;
-            margin: 10px;
-        }
-
-        .item_div_button {
-            max-width: 100%;
-            min-height: 220px;
-        }
-
-        .mk {
-            height: 160px;
-        }
-
-        #search,
-        .searchinsearch {
-            font-size: 14px;
-            padding: 10px 14px;
-        }
-
-        .pilihan {
-            font-size: 13px;
-            padding: 8px;
-            width: 100%;
-        }
-
-        .search_button {
-            font-size: 14px;
-            padding: 10px 20px;
-        }
-
-        .cobaa,
-        .coba2 {
-            font-size: 12px;
-            padding: 6px 10px;
-        }
-
-        .p_coba {
-            font-size: 13px;
-        }
-
-        .list-coba {
-            gap: 6px;
-            flex-wrap: wrap;
-        }
+    .h2_search {
+        font-size: 32px;
     }
+
+    .p_search,
+    .p_dsk {
+        font-size: 15px;
+    }
+
+    .img_pj {
+        width: 100%;
+        height: 32vh;
+        border-radius: 10px;
+    }
+
+    .btnfav,
+    .btnfavb {
+        padding: 12px 16px;
+        font-size: 15px;
+        margin-right: 10px;
+    }
+
+    .div_bahan span {
+        font-size: 36px;
+    }
+
+    .cnt-search {
+        margin: 20px 10px;
+        padding: 10px;
+    }
+
+    #list_makanan {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin: 10px;
+    }
+
+    .item_div_button {
+        max-width: 100%;
+        min-height: 220px;
+    }
+
+    .mk {
+        height: 160px;
+    }
+
+    #search,
+    #search-nav,
+    .searchinsearch {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .pilihan {
+        font-size: 13px;
+        padding: 8px;
+        width: 100%;
+    }
+
+    .search_button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .cobaa,
+    .coba2 {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .p_coba {
+        font-size: 13px;
+    }
+
+    .list-coba {
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+}
 
 @media screen and (max-width: 480px) {
     .nav {
@@ -2442,11 +2442,8 @@ button {
         padding: 10px;
     }
 
-    .nav form.active {
-        display: none !important;
-    }
-
     #search,
+    #search-nav,
     .searchforNav,
     .pilihan,
     .search_button,
@@ -2487,6 +2484,7 @@ button {
     }
 
     #search,
+    #search-nav,
     .searchinsearch {
         font-size: 13px;
         padding: 9px 12px;
@@ -2542,6 +2540,7 @@ button {
     }
 
     #search,
+    #search-nav,
     .searchinsearch {
         font-size: 12px;
         padding: 8px 10px;
@@ -2593,10 +2592,6 @@ button {
 
     .div_bahan span {
         font-size: 28px;
-    }
-
-    .nav form.active {
-        display: none !important;
     }
 }
 

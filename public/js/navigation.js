@@ -28,8 +28,7 @@ export function SelectMenu(PilihanMenu) {
             k.style.display = "none"
         })
         favlist.style.display = "flex"
-        ListMakanan.style = "display: grid;"
+        ListMakanan.style.display = "grid";
         simpanfav()
     });
 };
-

@@ -120,7 +120,7 @@ ob.observe(Sc);
 
 recent.forEach(r => { r.style.display = "none"; });
 recents.forEach(r => { r.style.display = "none"; });
-KotakPenjelasan.forEach((p) => { p.style = "display: none;"; });
+KotakPenjelasan.forEach((p) => { p.style.display = "none"; });
 
 SIS.addEventListener("input", () => { SFN.value = SIS.value; });
 SFN.addEventListener("input", () => { SIS.value = SFN.value; });
@@ -169,51 +169,46 @@ recentslist.addEventListener("click", (event) => {
     searchMakanan(PilihanFilter.value);
 });
 
-<<<<<<< HEAD
 ForNavSc.addEventListener("submit", (event) => {
     event.preventDefault();
-=======
-ForNavSc.addEventListener("submit", () => {
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     searchMakanan(PilihanFilter.value);
     addrecent(SFN.value);
 });
 
-<<<<<<< HEAD
 Sc.addEventListener("submit", (event) => {
     event.preventDefault();
-=======
-Sc.addEventListener("submit", () => {
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     searchMakanan(PilihanFilter.value);
     addrecent(SIS.value);
 });
 
-KotakPenjelasan.forEach((penjelasan) => {
-    BtnBackPJ.addEventListener("click", async () => {
+BtnBackPJ.addEventListener("click", async () => {
+    KotakPenjelasan.forEach((penjelasan) => {
         penjelasan.classList.add('animback1');
-        penjelasan.style = "animation: color 5s ease infinite, besarkecil1 2s ease;";
-        await sleep(2000);
+        penjelasan.style.animation = "color 5s ease infinite, besarkecil1 2s ease";
+    });
 
-        if (nav_type == 2) {
-            SearchNav.forEach(s => {
-                s.classList.remove("aback");
-                s.style = "display: flex;";
-                halamansearch = true;
-            });
-        } else if (nav_type == 1) {
-            Beranda.forEach(Beranda => {
-                Beranda.style = "display: flex;";
-            });
-        } else if (nav_type == 3) {
-            FavPage.forEach(fav => {
-                fav.style.display = "flex";
-                favlist.style = "display: flex;";
-                TextTopFav.style = "display: flex;";
-            });
-        }
+    await sleep(2000);
 
-        penjelasan.style = "display: none;";
+    if (nav_type == 2) {
+        SearchNav.forEach(s => {
+            s.classList.remove("aback");
+            s.style.display = "flex";
+            halamansearch = true;
+        });
+    } else if (nav_type == 1) {
+        Beranda.forEach(Beranda => {
+            Beranda.style.display = "flex";
+        });
+    } else if (nav_type == 3) {
+        FavPage.forEach(fav => {
+            fav.style.display = "flex";
+            favlist.style.display = "flex";
+            TextTopFav.style.display = "flex";
+        });
+    }
+
+    KotakPenjelasan.forEach((penjelasan) => {
+        penjelasan.style.display = "none";
         penjelasan.classList.remove('animback1');
     });
 });
@@ -232,7 +227,7 @@ ListMakanan.addEventListener("click", async (event) => {
 
     await sleep(2000);
 
-    SearchNav.forEach(s => { s.style = "display: none"; });
+    SearchNav.forEach(s => { s.style.display = "none"; });
 
     await ambildatabtn(item.id);
 });
@@ -240,16 +235,7 @@ ListMakanan.addEventListener("click", async (event) => {
 TopTextB.forEach(btnb => {
     btnb.addEventListener("click", (event) => {
         ambildatabtn(btnb.id);
-<<<<<<< HEAD
-        Beranda.forEach(Beranda => { Beranda.style = "display: none;"; });
-=======
-        console.log(btnb.id);
-
-        Beranda.forEach(Beranda => {
-            Beranda.style = "display: none;";
-        });
-
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
+        Beranda.forEach(Beranda => { Beranda.style.display = "none"; });
         halamansearch = false;
     });
 });
@@ -266,7 +252,6 @@ favlist.addEventListener("click", async (event) => {
     const btndivv = event.target.closest(".item_div_button");
     if (!btndivv) return;
 
-<<<<<<< HEAD
     halamansearch = false;
     favlist.classList.add("aback");
     favlist.style.animation = "trans2back 2s ease";
@@ -274,19 +259,6 @@ favlist.addEventListener("click", async (event) => {
     await sleep(2000);
 
     FavPage.forEach(fav => { fav.style.display = "none"; });
-=======
-    console.log(btndivv.id);
-    halamansearch = false;
-
-    favlist.classList.add("aback");
-    favlist.style.animation = "trans2back 2s ease";
-
-    console.log("dimulai");
-
-    await sleep(1);
-
-    favlist.style.display = "none";
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     ambildatabtn(btndivv.id);
 });
 
@@ -399,8 +371,6 @@ AboutSelection.addEventListener("click", () => {
 });
 
 
-//-------------------------------------------
-
 const BFoot = document.querySelector(".berandafooter");
 const SFoot = document.querySelector(".searchfooter");
 const FFoot = document.querySelector(".favfooter");
@@ -469,11 +439,8 @@ cobaa.forEach((cobaa) => {
     });
 });
 
-<<<<<<< HEAD
 
 BerandaSelectionNav.click();
-=======
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
 coba();
 randomimage();
 SelectMenu(Beranda);

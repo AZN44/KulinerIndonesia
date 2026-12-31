@@ -51,7 +51,6 @@ export async function searchMakanan(pilihann) {
             div.id = makanan.id;
             TopItemBN.id = makanan.id;
 
-            //div.style.backgroundImage = `url('${makanan.image_url}')`;
             if (index % 2 === 0) {
                 div.style.backgroundColor = "#FCE7F3";
             } else {
@@ -77,7 +76,7 @@ export async function searchMakanan(pilihann) {
         });
 
         if (data.length == "") {
-            NoneLabel.style = "display: flex;"
+            NoneLabel.style.display = "flex";
             lbl.className = "tidak_ditemukan";
             lbl.textContent = "Tidak Ditemukan " + "'" + search.value.trim() + "'";
 
@@ -93,11 +92,11 @@ export async function searchMakanan(pilihann) {
         console.error(error);
     }
 
-    
+
 }
 
 export async function filter(pilihann) {
-    reqq = ++requestid;
+    let reqq = ++requestid;
 
     await searchMakanan(pilihann);
 
@@ -113,33 +112,33 @@ export async function filter(pilihann) {
 }
 
 
- export async function provinsidrpdwn() {
+export async function provinsidrpdwn() {
     const provinsi_set = new Set()
     ListMakanan.innerHTML = "";
 
-     try {
-         const data = await ambilKuliner();
+    try {
+        const data = await ambilKuliner();
 
-         console.log(data);
+        console.log(data);
 
-         data.sort((a, b) => a.provinsi.localeCompare(b.provinsi));
+        data.sort((a, b) => a.provinsi.localeCompare(b.provinsi));
 
-         data.forEach(daerah => {
-             if (provinsi_set.has(daerah.provinsi)) {
-                 return
-             }
-             provinsi_set.add(daerah.provinsi)
-             const option = document.createElement("option")
+        data.forEach(daerah => {
+            if (provinsi_set.has(daerah.provinsi)) {
+                return
+            }
+            provinsi_set.add(daerah.provinsi)
+            const option = document.createElement("option")
 
-             option.className = "provinsi-option";
-             option.value = daerah.provinsi;
-             option.textContent = daerah.provinsi;
+            option.className = "provinsi-option";
+            option.value = daerah.provinsi;
+            option.textContent = daerah.provinsi;
 
-             PilihanFilter.appendChild(option);
+            PilihanFilter.appendChild(option);
 
-         })
-     } catch (error) {
-         console.error(error);
+        })
+    } catch (error) {
+        console.error(error);
     }
 
 }
@@ -241,5 +240,5 @@ export function addrecent(key) {
     recentdata.unshift(key);
     recentdata = recentdata.slice(0, 5);
 
-    localStorage.setItem("recentsearch", JSON.stringify(recentdata)); 
+    localStorage.setItem("recentsearch", JSON.stringify(recentdata));
 }
