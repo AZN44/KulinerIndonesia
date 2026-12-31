@@ -254,8 +254,6 @@ favlist.addEventListener("click", async (event) => {
     if (!btndivv) return;
 
     halamansearch = false;
-    favlist.classList.add("aback");
-    favlist.style.animation = "trans2back 2s ease";
 
     await sleep(2000);
 
