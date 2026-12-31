@@ -785,7 +785,7 @@ button {
 .recent {
     flex: 1;
     position: absolute;
-    top: 80%;
+    top: 60%;
     left: 30%;
     width: 50%;
     max-height: 250px;
