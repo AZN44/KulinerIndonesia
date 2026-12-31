@@ -184,7 +184,6 @@ Sc.addEventListener("submit", (event) => {
 BtnBackPJ.addEventListener("click", async () => {
     KotakPenjelasan.forEach((penjelasan) => {
         penjelasan.classList.add('animback1');
-        penjelasan.style.animation = "color 5s ease infinite, besarkecil1 2s ease";
     });
 
     await sleep(2000);
