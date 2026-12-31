@@ -194,6 +194,8 @@ BtnBackPJ.addEventListener("click", async () => {
             s.style.display = "flex";
             halamansearch = true;
         });
+        ListMakanan.classList.remove("aback");
+        ListMakanan.style.animation = "trans2 0.5s ease";
     } else if (nav_type == 1) {
         Beranda.forEach(Beranda => {
             Beranda.style.display = "flex";
