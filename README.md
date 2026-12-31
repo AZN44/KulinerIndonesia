@@ -1,71 +1,94 @@
-
-<div align="center">
+ <div align="center">
 
 # Kuliner Daerah Indonesia
 
-### Jelajahi Cita Rasa Kuliner Di Indonesia
+### Jelajahi Cita Rasa Kuliner di Indonesia
 
 Website untuk mengenal dan menjelajahi berbagai makanan khas dari seluruh daerah di Indonesia.
 
-<br>
+[![Demo Website](https://img.shields.io/badge/Lihat-Demo_Website-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://kuliner-indonesiaa.vercel.app/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
 </div>
 
 ---
 
-## Preview
+## 🌐 Demo Website
+
+Website dapat diakses secara langsung melalui tautan berikut:
+
+**[Kuliner Daerah Indonesia](https://kuliner-indonesiaa.vercel.app/)**
+
+Silakan kunjungi website untuk menjelajahi berbagai informasi mengenai makanan khas dari berbagai daerah di Indonesia.
+
+---
+
+## 🖼️ Tampilan Website
 
 <div align="center">
-  <img src="https://github.com/AZN44/KulinerIndonesia/blob/main/Tampilan.jpg" width="90%" alt="Kuliner Daerah Indonesia Preview">
+
+<img src="https://github.com/AZN44/KulinerIndonesia/blob/main/Tampilan.jpg" width="90%" alt="Tampilan Website Kuliner Daerah Indonesia">
+
 </div>
 
-## About
+---
 
-**Kuliner Daerah Indonesia** merupakan website yang dibuat untuk memperkenalkan kekayaan kuliner tradisional dari berbagai daerah di Indonesia.
+## 📖 Tentang Proyek
 
-Website ini menyediakan informasi mengenai nama makanan, asal daerah, deskripsi, bahan-bahan, hingga cara pembuatannya. Pengguna juga dapat mencari makanan berdasarkan nama maupun menyaringnya berdasarkan provinsi.
+**Kuliner Daerah Indonesia** merupakan website yang dikembangkan untuk memperkenalkan kekayaan kuliner tradisional dari berbagai daerah di Indonesia.
 
-Proyek ini dikembangkan sebagai media informasi digital untuk meningkatkan pengetahuan mengenai kuliner daerah sekaligus membantu melestarikan warisan kuliner Indonesia.
+Website ini menyediakan berbagai informasi mengenai makanan khas, mulai dari nama makanan, asal daerah, provinsi, deskripsi, gambar, bahan-bahan, hingga cara pembuatannya.
 
-## Features
+Pengguna juga dapat mencari makanan berdasarkan nama serta menyaring daftar makanan berdasarkan provinsi asalnya.
 
-- **Food Search**  
-  Mencari berbagai makanan berdasarkan nama.
+Proyek ini dibuat sebagai media informasi digital yang bertujuan untuk meningkatkan pengetahuan masyarakat mengenai kuliner daerah sekaligus membantu melestarikan warisan kuliner Indonesia.
 
-- **Province Filter**  
+## ✨ Fitur
+
+- **Pencarian Makanan**
+
+  Memudahkan pengguna mencari berbagai makanan berdasarkan nama.
+
+- **Filter Provinsi**
+
   Menyaring daftar makanan berdasarkan provinsi asal.
 
-- **Favorites**  
-  Menyimpan dan mengelola daftar makanan favorit.
+- **Daftar Favorit**
 
-- **Food Details**  
-  Menampilkan informasi lengkap mengenai makanan, termasuk deskripsi, bahan, dan cara memasak.
+  Menyimpan dan mengelola daftar makanan yang disukai pengguna.
 
-- **Dynamic Content**  
-  Menampilkan informasi makanan yang diperoleh dari database.
+- **Detail Makanan**
 
-- **Navigation**  
-  Memudahkan pengguna berpindah antarhalaman website.
+  Menampilkan informasi lengkap mengenai makanan, termasuk deskripsi, bahan-bahan, dan cara memasak.
 
-## Tech Stack
+- **Konten Dinamis**
 
-| Technology | Description |
+  Menampilkan informasi makanan yang diperoleh secara langsung dari database.
+
+- **Navigasi Website**
+
+  Memudahkan pengguna berpindah antarhalaman dan mengakses berbagai bagian website.
+
+## 🛠️ Teknologi yang Digunakan
+
+| Teknologi | Kegunaan |
 |---|---|
 | HTML5 | Membangun struktur halaman website. |
-| CSS3 | Mengatur tampilan, layout, dan responsivitas. |
-| JavaScript | Mengelola interaksi dan fungsionalitas frontend. |
+| CSS3 | Mengatur tampilan, tata letak, dan responsivitas website. |
+| JavaScript | Mengelola interaksi dan fungsionalitas website. |
 | Node.js | Menjalankan JavaScript pada sisi server. |
 | Express.js | Mengelola server dan routing backend. |
-| Supabase | Menyediakan database dan penyimpanan data. |
+| Supabase | Menyediakan layanan database dan penyimpanan data. |
 
-## Project Structure
+## 📁 Struktur Proyek
+
+Berikut merupakan gambaran struktur direktori proyek:
 
 ```text
 KulinerIndonesia/
@@ -85,93 +108,116 @@ KulinerIndonesia/
 └── README.md
 ```
 
-## Getting Started
+## 🚀 Cara Menjalankan Proyek
 
-Ikuti langkah berikut untuk menjalankan proyek secara lokal.
+Ikuti langkah-langkah berikut untuk menjalankan proyek secara lokal.
 
-### Requirements
+### Persyaratan
 
-Pastikan perangkat sudah memiliki:
+Pastikan perangkat sudah memiliki beberapa perangkat lunak berikut:
 
 - [Node.js](https://nodejs.org/)
 - npm (biasanya sudah termasuk dalam instalasi Node.js)
-- Web Browser
+- Peramban web (Google Chrome, Firefox, dan sebagainya)
 - Git
 
-### Installation
+### 1. Mengunduh Repository
 
-**1. Clone repository**
+Buka terminal, kemudian jalankan perintah berikut:
 
 ```bash
 git clone https://github.com/AZN44/KulinerIndonesia.git
 ```
 
-**2. Masuk ke direktori proyek**
+### 2. Masuk ke Direktori Proyek
 
 ```bash
 cd KulinerIndonesia
 ```
 
-**3. Install dependencies**
+### 3. Memasang Dependencies
+
+Jalankan perintah berikut untuk memasang seluruh kebutuhan proyek:
 
 ```bash
 npm install
 ```
 
-**4. Konfigurasi environment**
+### 4. Mengatur Environment
 
-Jika proyek menggunakan environment variables, buat file `.env` sesuai konfigurasi server.
+Jika proyek menggunakan variabel lingkungan, buat file `.env` pada direktori utama proyek.
 
-Contoh:
+Contoh konfigurasi:
 
 ```env
 PORT=3000
-SUPABASE_URL=your_supabase_url
-SUPABASE_KEY=your_supabase_key
+SUPABASE_URL=alamat_supabase
+SUPABASE_KEY=kunci_supabase
 ```
 
-Jangan membagikan file `.env` atau memasukkan API key rahasia ke repository publik.
+Sesuaikan konfigurasi tersebut dengan pengaturan proyek yang sebenarnya.
 
-**5. Jalankan server**
+**Catatan:** Jangan membagikan file `.env` atau memasukkan kunci API rahasia ke repository publik.
+
+### 5. Menjalankan Server
 
 ```bash
 npm start
 ```
 
-**6. Buka website**
+### 6. Membuka Website
 
-Akses melalui browser:
+Setelah server berhasil dijalankan, buka peramban dan akses alamat berikut:
 
 ```text
 http://localhost:3000
 ```
 
-## Database
+## 🗄️ Database
 
-Proyek ini menggunakan **Supabase** sebagai layanan database untuk menyimpan informasi kuliner.
+Proyek ini menggunakan **Supabase** sebagai layanan database untuk menyimpan dan mengelola informasi kuliner.
 
-Data yang disimpan mencakup:
+Data yang disimpan meliputi:
 
-- Nama makanan
-- Daerah asal
-- Provinsi
-- Deskripsi makanan
-- Gambar makanan
-- Kalori
-- Bahan-bahan
-- Cara memasak
+| Kolom | Keterangan |
+|---|---|
+| Nama Makanan | Nama makanan khas daerah. |
+| Daerah Asal | Daerah asal makanan. |
+| Provinsi | Provinsi asal makanan. |
+| Deskripsi Singkat | Penjelasan singkat mengenai makanan. |
+| Deskripsi | Informasi lebih lengkap mengenai makanan. |
+| Gambar | Tautan gambar makanan. |
+| Kalori | Informasi kandungan kalori makanan. |
+| Bahan | Daftar bahan yang digunakan. |
+| Cara Memasak | Langkah-langkah pembuatan makanan. |
 
-## Development
+## 🔧 Pengembangan Proyek
 
-Proyek ini dikembangkan secara bertahap melalui proses perencanaan, pembuatan prototype, pengembangan fitur, pengujian, dan perbaikan.
+Proyek ini dikembangkan secara bertahap melalui beberapa proses, mulai dari perencanaan, pembuatan prototype, pengembangan fitur, pengujian, hingga penyempurnaan.
 
-Fokus pengembangan meliputi kemudahan penggunaan, penyajian informasi, serta penyempurnaan tampilan dan fungsionalitas website.
+Beberapa aspek yang menjadi fokus pengembangan antara lain:
 
+- Penyempurnaan tampilan dan desain antarmuka.
+- Pengembangan fitur pencarian dan penyaringan makanan.
+- Pengelolaan daftar makanan favorit.
+- Integrasi dan pengelolaan database.
+- Peningkatan kemudahan penggunaan website.
+- Perbaikan fungsi berdasarkan hasil pengujian.
+
+## 🎯 Tujuan Proyek
+
+Melalui pengembangan website ini, diharapkan pengguna dapat lebih mudah mengenal berbagai makanan khas dari seluruh Indonesia.
+
+Selain itu, proyek ini diharapkan dapat menjadi salah satu media digital untuk memperkenalkan dan menjaga keberagaman kuliner tradisional Indonesia agar tetap dikenal oleh generasi berikutnya.
+
+---
 
 <div align="center">
 
 **Kuliner Daerah Indonesia**
 
-*Dibuat dengan penuh perhatian untuk memperkenalkan kuliner di Indonesia.*
+*Dibuat dengan penuh perhatian untuk memperkenalkan kekayaan kuliner Indonesia.*
+
+🌐 [Kunjungi Website](https://kuliner-indonesiaa.vercel.app/) · 💻 [Lihat Repository](https://github.com/AZN44/KulinerIndonesia)
 
 </div>
