@@ -60,7 +60,7 @@ Proyek ini dikembangkan sebagai media informasi sekaligus upaya mengenalkan dan 
 1. Clone repository:
 
    ```bash
-   git clone <repository-url>
+   git clone <https://github.com/AZN44/KulinerIndonesia>
    ```
 
 2. Masuk ke folder proyek.
