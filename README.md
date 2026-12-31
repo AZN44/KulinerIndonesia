@@ -3,7 +3,7 @@
 
 # Kuliner Daerah Indonesia
 
-### Explore the Taste of Indonesian Culinary Heritage
+### Jelajahi Cita Rasa Kuliner Di Indonesia
 
 Website untuk mengenal dan menjelajahi berbagai makanan khas dari seluruh daerah di Indonesia.
 
