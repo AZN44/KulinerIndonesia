@@ -40,7 +40,7 @@ export async function simpanfav() {
 
             div.innerHTML = `
             <div class="top_item fav-ti">
-                <img class="makanan mk mkk" src="${d.image_url}"/>
+                <img class="makanan mk mkk" src="${d.image_url}" loading="lazy" decoding="async" width="400" height="150"/>
             </div>
             <div class="bottom-item fav-bi">
                 <p class="fa-solid fa-location-dot dhr"> ${d.daerah}</p>
@@ -71,5 +71,3 @@ export async function simpanfav() {
 
 
 }
-
-
