@@ -285,7 +285,8 @@ document.addEventListener("click", (event) => {
     const sudahDisukai = favlists.includes(id);
 
     if (sudahDisukai) {
-        favlists = favlists.filter(favId => favId !== id);
+        const idxFav = favlists.indexOf(id);
+        if (idxFav !== -1) favlists.splice(idxFav, 1);
         console.log("Makanan tidak disukai:", id);
     } else {
         favlists.push(id);
