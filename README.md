@@ -23,7 +23,7 @@ Website untuk mengenal dan menjelajahi berbagai makanan khas dari seluruh daerah
 ## Preview
 
 <div align="center">
-  <img src="assets/preview.png" width="90%" alt="Kuliner Daerah Indonesia Preview">
+  <img src="tampilan.jpg" width="90%" alt="Kuliner Daerah Indonesia Preview">
 </div>
 
 ## About
