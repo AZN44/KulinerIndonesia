@@ -169,22 +169,14 @@ recentslist.addEventListener("click", (event) => {
     searchMakanan(PilihanFilter.value);
 });
 
-<<<<<<< HEAD
 ForNavSc.addEventListener("submit", (event) => {
     event.preventDefault();
-=======
-ForNavSc.addEventListener("submit", () => {
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     searchMakanan(PilihanFilter.value);
     addrecent(SFN.value);
 });
 
-<<<<<<< HEAD
 Sc.addEventListener("submit", (event) => {
     event.preventDefault();
-=======
-Sc.addEventListener("submit", () => {
->>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     searchMakanan(PilihanFilter.value);
     addrecent(SIS.value);
 });
