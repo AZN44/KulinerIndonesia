@@ -6,7 +6,7 @@
 
 Website untuk mengenal dan menjelajahi berbagai makanan khas dari seluruh daerah di Indonesia.
 
-[![Website](https://img.shields.io/badge/Website-Lihat_Website-00C7B7?style=flat-square)](https://kuliner-indonesiaa.vercel.app/)
+[![Website](https://img.shields.io/badge/Lihat_Website-00C7B7?style=flat-square)](https://kuliner-indonesiaa.vercel.app/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
