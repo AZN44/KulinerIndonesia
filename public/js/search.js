@@ -59,8 +59,7 @@ export async function searchMakanan(pilihann) {
 
             div.innerHTML = `
             <div class="top-item">
-                <img class="makanan mk" src="${makanan.image_url}" alt="${makanan.nama}" class="item-image">
-               
+                <img class="makanan mk" src="${makanan.image_url}" alt="${makanan.nama}" loading="lazy" decoding="async" width="400" height="150">
             </div>
             <div class="bottom-item">
                 <p class="fa-solid fa-location-dot dhr"> ${makanan.daerah}</p>
