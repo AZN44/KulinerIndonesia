@@ -19,7 +19,7 @@ Website untuk mengenal dan menjelajahi berbagai makanan khas dari seluruh daerah
 
 ---
 
-## 🌐 Demo Website
+## Website
 
 Website dapat diakses secara langsung melalui tautan berikut:
 
@@ -29,7 +29,7 @@ Silakan kunjungi website untuk menjelajahi berbagai informasi mengenai makanan k
 
 ---
 
-## 🖼️ Tampilan Website
+## Tampilan Website
 
 <div align="center">
 
@@ -39,7 +39,7 @@ Silakan kunjungi website untuk menjelajahi berbagai informasi mengenai makanan k
 
 ---
 
-## 📖 Tentang Proyek
+## Tentang Proyek
 
 **Kuliner Daerah Indonesia** merupakan website yang dikembangkan untuk memperkenalkan kekayaan kuliner tradisional dari berbagai daerah di Indonesia.
 
@@ -49,7 +49,7 @@ Pengguna juga dapat mencari makanan berdasarkan nama serta menyaring daftar maka
 
 Proyek ini dibuat sebagai media informasi digital yang bertujuan untuk meningkatkan pengetahuan masyarakat mengenai kuliner daerah sekaligus membantu melestarikan warisan kuliner Indonesia.
 
-## ✨ Fitur
+## Fitur
 
 - **Pencarian Makanan**
 
@@ -75,7 +75,7 @@ Proyek ini dibuat sebagai media informasi digital yang bertujuan untuk meningkat
 
   Memudahkan pengguna berpindah antarhalaman dan mengakses berbagai bagian website.
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
@@ -86,7 +86,7 @@ Proyek ini dibuat sebagai media informasi digital yang bertujuan untuk meningkat
 | Express.js | Mengelola server dan routing backend. |
 | Supabase | Menyediakan layanan database dan penyimpanan data. |
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 
 Berikut merupakan gambaran struktur direktori proyek:
 
@@ -108,7 +108,7 @@ KulinerIndonesia/
 └── README.md
 ```
 
-## 🚀 Cara Menjalankan Proyek
+## Cara Menjalankan Proyek
 
 Ikuti langkah-langkah berikut untuk menjalankan proyek secara lokal.
 
@@ -173,7 +173,7 @@ Setelah server berhasil dijalankan, buka peramban dan akses alamat berikut:
 http://localhost:3000
 ```
 
-## 🗄️ Database
+## Database
 
 Proyek ini menggunakan **Supabase** sebagai layanan database untuk menyimpan dan mengelola informasi kuliner.
 
@@ -191,7 +191,7 @@ Data yang disimpan meliputi:
 | Bahan | Daftar bahan yang digunakan. |
 | Cara Memasak | Langkah-langkah pembuatan makanan. |
 
-## 🔧 Pengembangan Proyek
+## Pengembangan Proyek
 
 Proyek ini dikembangkan secara bertahap melalui beberapa proses, mulai dari perencanaan, pembuatan prototype, pengembangan fitur, pengujian, hingga penyempurnaan.
 
@@ -204,7 +204,7 @@ Beberapa aspek yang menjadi fokus pengembangan antara lain:
 - Peningkatan kemudahan penggunaan website.
 - Perbaikan fungsi berdasarkan hasil pengujian.
 
-## 🎯 Tujuan Proyek
+## Tujuan Proyek
 
 Melalui pengembangan website ini, diharapkan pengguna dapat lebih mudah mengenal berbagai makanan khas dari seluruh Indonesia.
 
@@ -218,6 +218,6 @@ Selain itu, proyek ini diharapkan dapat menjadi salah satu media digital untuk m
 
 *Dibuat dengan penuh perhatian untuk memperkenalkan kekayaan kuliner Indonesia.*
 
-🌐 [Kunjungi Website](https://kuliner-indonesiaa.vercel.app/) · 💻 [Lihat Repository](https://github.com/AZN44/KulinerIndonesia)
+[Kunjungi Website](https://kuliner-indonesiaa.vercel.app/) · [Lihat Repository](https://github.com/AZN44/KulinerIndonesia)
 
 </div>
