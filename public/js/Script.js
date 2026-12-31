@@ -235,7 +235,11 @@ ListMakanan.addEventListener("click", async (event) => {
 TopTextB.forEach(btnb => {
     btnb.addEventListener("click", (event) => {
         ambildatabtn(btnb.id);
+<<<<<<< HEAD
         Beranda.forEach(Beranda => { Beranda.style.display = "none"; });
+=======
+        Beranda.forEach(Beranda => { Beranda.style = "display: none;"; });
+>>>>>>> aa7d25651e6bf14c5a21b2b85d0de40285bf39ad
         halamansearch = false;
     });
 });
