@@ -167,11 +167,6 @@ Proyek ini dikembangkan secara bertahap melalui proses perencanaan, pembuatan pr
 
 Fokus pengembangan meliputi kemudahan penggunaan, penyajian informasi, serta penyempurnaan tampilan dan fungsionalitas website.
 
-## License
-
-This project is developed for educational purposes.
-
----
 
 <div align="center">
 
