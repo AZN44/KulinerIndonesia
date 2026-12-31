@@ -169,14 +169,22 @@ recentslist.addEventListener("click", (event) => {
     searchMakanan(PilihanFilter.value);
 });
 
+<<<<<<< HEAD
 ForNavSc.addEventListener("submit", (event) => {
     event.preventDefault();
+=======
+ForNavSc.addEventListener("submit", () => {
+>>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     searchMakanan(PilihanFilter.value);
     addrecent(SFN.value);
 });
 
+<<<<<<< HEAD
 Sc.addEventListener("submit", (event) => {
     event.preventDefault();
+=======
+Sc.addEventListener("submit", () => {
+>>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     searchMakanan(PilihanFilter.value);
     addrecent(SIS.value);
 });
@@ -232,7 +240,16 @@ ListMakanan.addEventListener("click", async (event) => {
 TopTextB.forEach(btnb => {
     btnb.addEventListener("click", (event) => {
         ambildatabtn(btnb.id);
+<<<<<<< HEAD
         Beranda.forEach(Beranda => { Beranda.style = "display: none;"; });
+=======
+        console.log(btnb.id);
+
+        Beranda.forEach(Beranda => {
+            Beranda.style = "display: none;";
+        });
+
+>>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
         halamansearch = false;
     });
 });
@@ -249,6 +266,7 @@ favlist.addEventListener("click", async (event) => {
     const btndivv = event.target.closest(".item_div_button");
     if (!btndivv) return;
 
+<<<<<<< HEAD
     halamansearch = false;
     favlist.classList.add("aback");
     favlist.style.animation = "trans2back 2s ease";
@@ -256,6 +274,19 @@ favlist.addEventListener("click", async (event) => {
     await sleep(2000);
 
     FavPage.forEach(fav => { fav.style.display = "none"; });
+=======
+    console.log(btndivv.id);
+    halamansearch = false;
+
+    favlist.classList.add("aback");
+    favlist.style.animation = "trans2back 2s ease";
+
+    console.log("dimulai");
+
+    await sleep(1);
+
+    favlist.style.display = "none";
+>>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
     ambildatabtn(btndivv.id);
 });
 
@@ -438,8 +469,11 @@ cobaa.forEach((cobaa) => {
     });
 });
 
+<<<<<<< HEAD
 
 BerandaSelectionNav.click();
+=======
+>>>>>>> d1ad3053da6eb2a31f134e7ca06074c094ae4f60
 coba();
 randomimage();
 SelectMenu(Beranda);
