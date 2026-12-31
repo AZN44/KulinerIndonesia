@@ -1057,7 +1057,9 @@ button {
     border: solid 2px var(--color-border-light);
     flex-direction: column;
     overflow: hidden;
-    transition: all 0.5s ease;
+    transition: transform 0.3s ease, scale 0.3s ease, box-shadow 0.3s ease;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 280px;
 }
 
     .item_div_button h3 {
