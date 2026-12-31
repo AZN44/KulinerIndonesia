@@ -13,7 +13,7 @@ export const favlist = document.querySelector(".list-fav")
 
 export function SelectMenu(PilihanMenu) {
     console.log('selectmenu jalan');
-    [Beranda, SearchNav, FavPage, AboutPage, FavPage].forEach((items) => {
+    [Beranda, SearchNav, FavPage, AboutPage].forEach((items) => {
         items.forEach((item) => {
             item.style.display = "none";
         });
@@ -21,14 +21,22 @@ export function SelectMenu(PilihanMenu) {
 
     PilihanMenu.forEach((item) => {
         item.style.display = "flex";
-        DropdownMenu.forEach(d => {
-            d.classList.toggle('open-dropdown-menu', false);
-        })
-        KotakPenjelasan.forEach(k => {
-            k.style.display = "none"
-        })
-        favlist.style.display = "flex"
-        ListMakanan.style.display = "grid";
-        simpanfav()
     });
+
+    DropdownMenu.forEach(d => {
+        d.classList.toggle('open-dropdown-menu', false);
+    });
+
+    KotakPenjelasan.forEach(k => {
+        k.style.display = "none";
+    });
+
+    if (PilihanMenu === FavPage) {
+        favlist.style.display = "flex";
+        simpanfav();
+    }
+
+    if (PilihanMenu === SearchNav) {
+        ListMakanan.style.display = "grid";
+    }
 };
